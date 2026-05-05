@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B1D1D"
+    android:foregroundTint="#FFFEFE"
+    android:foregroundTintMode="add"
+    tools:context=".EstimuladaActivity">
+
+    <TextView
+        android:id="@+id/textPergunta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginTop="120dp"
+        android:text="Com qual frequência você vai ao cinema?"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupGeneros"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginTop="75dp"
+        android:foregroundTint="#FFFBFB"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textPergunta">
+
+        <RadioButton
+            android:id="@+id/rdAcao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FDFDFD"
+            android:buttonTint="#FFFFFF"
+            android:text="Pelo menos uma vez na semana"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdCom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pelo menos uma vez em duas semanas"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdTerror"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pelo menos uma vez no mês"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdAnim"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pelo menos uma vez em  2-3 meses"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdSusp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pelo menos uma vez em 6 meses"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdRom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pelo menos uma vez no ano"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rdFant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Não vai ao cinema"
+            android:textColor="#FFFFFF" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btVoltar"
+        android:layout_width="109dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="28dp"
+        android:backgroundTint="#A60000"
+        android:text="Voltar"
+        android:textColor="#FFFFFF"
+        android:textColorLink="#FFFFFF"
+        app:cornerRadius="50px"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.506"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btEnv" />
+
+    <Button
+        android:id="@+id/btEnv"
+        android:layout_width="106dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="91dp"
+        android:backgroundTint="#A60000"
+        android:text="Enviar"
+        android:textColor="#FFFFFF"
+        android:textColorLink="#FFFFFF"
+        app:cornerRadius="50px"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroupGeneros" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B1D1D"
+    tools:context=".ProblemaActivity">
+
+    <TextView
+        android:id="@+id/textPergunta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Selecione exatamente 3 problemas que te afastam do cinema:"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/btEnv"
+        app:layout_constraintTop_toBottomOf="@+id/textPergunta">
+
+        <LinearLayout
+            android:id="@+id/layoutCheckboxes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <CheckBox android:id="@+id/cb1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Valor dos ingressos" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Qualidade do som/imagem" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Localização do cinema" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Salas desconfortáveis" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Valor dos produtos na bomboniere" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Falta de tempo" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pouco interesse nos filmes em cartaz" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Comportamento dos outros clientes" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Horários pouco convenientes" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+            <CheckBox android:id="@+id/cb10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filas longas" android:textColor="#FFFFFF" android:buttonTint="#FFFFFF" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btEnv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#A60000"
+        android:text="Enviar"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toTopOf="@+id/btVoltar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btVoltar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#A60000"
+        android:text="Voltar"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
